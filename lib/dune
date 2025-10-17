@@ -1,0 +1,3 @@
+(library
+ (name cdu)
+ (libraries eio))
